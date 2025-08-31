@@ -1,0 +1,5 @@
+rootProject.name = 'virtual-thread-mentoring'
+
+include 'virtual-threads-module'
+include 'classic-threads-module'
+
